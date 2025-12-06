@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products and Services</title>
+    <script src="assets/js/loader.js"></script>
+
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+<style>
+     
+      h3{
+            font-size: 1.5rem;
+     }
+     section  ul li {
+    line-height: 1.8;
+    color: var(--text-gray);
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+     .cutomers-imglogo div {
+        box-shadow: 0 5px 20px rgba(118, 118, 118, 0.2);
+    }
+    @media (max-width: 576px) {
+          h3{
+            font-size: 1.2rem;
+     }
+    .left-right-section {
+        padding: 20px 0;
+    }
+        .section-title {
+        padding-top: 30px;
+                text-transform: uppercase;
+    }
+}
+</style>
+  <body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container-fluid">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <div class="social-links">
+              <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+              <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+              <a href="#" class="social-icon"
+                ><i class="bi bi-instagram"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="contact-info">
+              <a href="tel:+8801841491050" class="contact-link">
+                <i class="bi bi-telephone-fill"></i> +8801841491050
+              </a>
+              <a href="mailto:info@reverie-bd.com" class="contact-link">
+                <i class="bi bi-envelope-fill"></i> info@reverie-bd.com
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation with Offcanvas Sidebar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="assets/img/logo/logo-white.webp"
+            alt="Reverie Logo"
+            class="logo"
+            id="logo"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="offcanvas offcanvas-start"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+              <img
+                src="assets/img/logo/logo-white.webp"
+                alt="Reverie Logo"
+                style="height: 40px"
+              />
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul
+              class="navbar-nav justify-content-end flex-grow-1 pe-0 align-items-center"
+            >
+              <li class="nav-item">
+                <a class="nav-link " href="index.html">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link  dropdown-toggle"
+                  href="#"
+                  id="aboutDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  About <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+                  <li><a class="dropdown-item " href="our-history.html">Our History</a></li>
+                  <li>
+                    <a class="dropdown-item" href="board-of-directors.html">Board of Directors</a>
+                  </li>
+                  <li><a class="dropdown-item " href="our-customers.html">Our Customers</a></li>
+                  <li>
+                    <a class="dropdown-item" href="download.html">Download Documents</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link  dropdown-toggle"
+                  href="#"
+                  id="solutionsDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Solutions <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="solutionsDropdown">
+                  <li>
+                    <a class="dropdown-item " href="hvss.html">High Voltage Substation Solution</a>
+                  </li>
+                 
+                  <li><a class="dropdown-item " href="automation-solutions.html">Industrial & Substation Automation</a></li>
+                  <li>
+                    <a class="dropdown-item" href="gecs.html">Genset & Engine Control System</a>
+                  </li>
+                   <li>
+                    <a class="dropdown-item" href="civil-engineering.html">Civil Engineering</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link active dropdown-toggle"
+                  href="#"
+                  id="productsDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Products <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="productsDropdown">
+                  <li><a class="dropdown-item active" href="products.html">Products</a></li>
+                  <li><a class="dropdown-item" href="our-partnerships.html">Our Partnerships</a></li>
+                </ul>
+              </li>
+                           <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="toolsDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Tools <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="toolsDropdown">
+                  <li><a class="dropdown-item" href="testing-tools.html">Testing Tools</a></li>
+                  <li><a class="dropdown-item" href="factory-tools.html">Factory Tools</a></li>
+              
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="galleryDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Gallery <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="galleryDropdown">
+                  <li><a class="dropdown-item" href="gallery.html">Photos</a></li>
+                  <li><a class="dropdown-item" href="videos.html">Videos</a></li>
+                 
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link "
+                  href="press-media.html"
+                  
+                >
+                  Press
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact-us.html">Contact</a>
+              </li>
+              <li class="nav-item">
+                <a class="btn btn-mail" href="#">Mail</a>
+              </li>
+              <li class="nav-item">
+                <a class="btn btn-erp" href="#">ERP</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section with Video Background -->
+    <section class="subpage-hero-section  " id="subhero" >
+    <!-- animated blurred wave background -->
+    <svg 
+ viewBox="0 0 2 1" 
+ preserveAspectRatio="none">
+  <defs>
+    <path id="w" 
+      d="
+      m0 1v-.5 
+      q.5.5 1 0
+      t1 0 1 0 1 0
+      v.5z" />
+  </defs>
+  <g>
+   <use href="#w" y=".0" fill="#2d55aa" />
+   <use href="#w" y=".1" fill="#3461c1" />
+   <use href="#w" y=".2" fill="#4579e2" />
+  </g>
+ </svg>
+
+    <!-- dark overlay -->
+    <div class="hero-overlay"></div>
+
+    <!-- content -->
+    <div class="hero-content container">
+      <h1 class="hero-title">Products & Services</h1>
+      <p class="hero-sub">REVERIE oﬀers a wide range of Distribution and Power Transformers to meet the requirements of power distribution in factories, utilities,<br> industries, commercial buildings, etc. These transformers are manufactured at our factory in Polash, Narsingdi.</p>
+    </div>
+
+    <!-- decorative bottom fade -->
+    <div class="hero-bottom-edge"></div>
+    
+    </section>
+    
+
+
+
+
+<!-- ===================== TOP IMAGE + TEXT ===================== -->
+<section class="top-image">
+    <div class="container mt-5">
+        <div class="row align-items-center">
+
+            <!-- IMAGE -->
+            <div class="col-lg-6 mb-4">
+                <img src="https://picsum.photos/900/500?random=10" class="img-fluid rounded shadow">
+            </div>
+
+            <!-- TEXT -->
+            <div class="col-lg-6">
+                
+                <p>
+                    Reverie manufactures a wide range of high-quality electrical control & automation panels...
+                </p>
+                <ul>
+                    <li>SCADA – Supervisory Control System</li>
+                    <li>DCS – Distributed Control System</li>
+                    <li>PLC – Programmable Logic Controller</li>
+                    <li>HMI – Human Machine Interface</li>
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+</section>
+<section class="manfacturing">
+<div class="container">
+
+    <h2 class="section-title">Manufacturing Panel</h2>
+    
+    <div class="row g-3">
+
+        <!-- 16 Cards (4×4 grid) -->
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-plus-square"></i>
+                Protection & Relay Panels
+            </div>
+        </div>
+
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-bar-chart"></i>
+                Analytics & Automation Panels
+            </div>
+        </div>
+
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-cpu"></i>
+                Control Logic Interface Panels
+            </div>
+        </div>
+
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-diagram-3"></i>
+                Combined Control & SCADA Panels
+            </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-hdd-stack"></i>
+                Generator Control Panels
+            </div>
+        </div>
+
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-journal-check"></i>
+                Panel Protection Panels
+            </div>
+        </div>
+
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-server"></i>
+                Motor Control Panels
+            </div>
+        </div>
+
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-sliders"></i>
+                Feeder Control Panels
+            </div>
+        </div>
+
+        <!-- Additional Rows -->
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-terminal"></i>
+                RTU Panels
+            </div>
+        </div>
+
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-grid-3x3-gap"></i>
+                Automation Panels
+            </div>
+        </div>
+
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-diagram-2"></i>
+                Mimic Meter Panels
+            </div>
+        </div>
+
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-clipboard-check"></i>
+                Data Control Panels
+            </div>
+        </div>
+
+        <!-- Last row -->
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-lightning"></i>
+                Synchronizing Panels
+            </div>
+        </div>
+
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-bounding-box"></i>
+                Data Type Control Panels
+            </div>
+        </div>
+
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-diagram-3-fill"></i>
+                Trip Control Panels
+            </div>
+        </div>
+
+        <div class="col-md-3 col-6">
+            <div class="gradient-card">
+                <i class="bi bi-square"></i>
+                Monitoring Control Panels
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- ===================== ComAp SECTION ===================== -->
+<section class="comap">
+    <div class="container">
+
+        <h2 class="section-title ">ComAp</h2>
+        <div class="section-divider mt-0 mb-0 pb-0"></div>
+
+        <p class="text-center mb-5 mt-0">
+           ComAp is a dynamic international company with a solid reputation for delivering innovative electronic solutions to the power generation, industrial engine and equipment market. By providing customers with state -o f- the – art products, ComAp has built a name for delivering excellent reliability and good value.
+
+InteliNano NT.
+InteliLite NT.
+
+        </p>
+
+        <div class="row g-3">
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-hdd"></i>InteliVision NT</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-hdd-stack"></i>InteliSys NT</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-cpu-fill"></i>InteliCompact NT</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-hdd-network"></i>InteliDrive NT</div></div>
+
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-pip"></i>InteliVision NT RB</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-shield-fill-check"></i>MARINE NT MMC</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-briefcase"></i>InteliPro</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-gear-wide-connected"></i>InteliGen NT</div></div>
+
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-sliders"></i>Engine Control NT</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-bar-chart"></i>InteliDrive DCU</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-graph-up-arrow"></i>Synchronizers</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-lightning"></i>Power Control NT</div></div>
+
+            <div class="col-12">
+                <p>Governors America Corp. is a leading provider of innovative engine control products to a worldwide list of customers. Their dedication and focus on our world market has resulted in a vertically integrated company with complete design, development, production, and marketing capabilities for its family of electromechanical and electronic devices for precise engine control and system integration.
+
+Governors America Corp. (GAC) is a leading provider of engine governing and system controls to a worldwide list of equipment manufacturers and power providers. From isochronous governors and fuel controls to sophisticated multi – engine load sharing/power control systems, GAC has innovative solutions to meet and exceed all of your needs.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="m-facility">
+    <div class="container">
+
+        <h2 class="section-title ">Manufacturing Facility</h2>
+        
+
+        <p class="text-center mb-5 mt-0">
+           ComAp is a dynamic international company with a solid reputation for delivering innovative electronic solutions to the power generation, industrial engine and equipment market. By providing customers with state -o f- the – art products, ComAp has built a name for delivering excellent reliability and good value.
+
+InteliNano NT.
+InteliLite NT.
+
+        </p>
+
+        <div class="row g-3">
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-hdd"></i>InteliVision NT</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-hdd-stack"></i>InteliSys NT</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-cpu-fill"></i>InteliCompact NT</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-hdd-network"></i>InteliDrive NT</div></div>
+
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-pip"></i>InteliVision NT RB</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-shield-fill-check"></i>MARINE NT MMC</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-briefcase"></i>InteliPro</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-gear-wide-connected"></i>InteliGen NT</div></div>
+
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-sliders"></i>Engine Control NT</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-bar-chart"></i>InteliDrive DCU</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-graph-up-arrow"></i>Synchronizers</div></div>
+            <div class="col-md-3 col-6"><div class="gradient-card"><i class="bi bi-lightning"></i>Power Control NT</div></div>
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer-section section-color-block mt-2 mt-sm-5" id="our-footer">
+      <div class="wave-separator wave-separator-top">
+        <svg viewBox="0 0 500 30">
+          <path d="M 0,10 C 150,70 350,-30 500,30 L 500,00 L 0,0"></path>
+        </svg>
+      </div>
+   <div class="container">
+        <h2 class="section-title-color text-white mt-0 mt-sm-0 opacity-0">footer</h2>
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-md-3 col-12">
+                <h4 class="footer-title">Registered Office</h4>
+                <ul>
+                    <li>Evergreen Plaza, 5th Floor,<br>260/B Tejgaon I/A, Dhaka 1208</li>
+                    <li>Tel: +880 1841 436100</li>
+                    <li><a href="mailto:info@reverie-bd.com">info@reverie-bd.com</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3 col-12">
+                <h4 class="footer-title">Project Office</h4>
+                <ul>
+                    <li>House #95, Block #B, Road #4, Banani, Dhaka</li>
+                    <li>Tel: +880 1841 436100</li>
+                    <li><a href="mailto:info@reverie-bd.com">info@reverie-bd.com</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3 col-12">
+                <h4 class="footer-title">Factory Office</h4>
+                <ul>
+                    <li>Narsinghachar, Noakanda, Gozaria,<br>Palash, Narsingdi</li>
+                    <li>Tel: +880 1841 436100</li>
+                    <li><a href="mailto:info@reverie-bd.com">info@reverie-bd.com</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3 col-12">
+                <h4 class="footer-title">Contact Us</h4>
+                <ul>
+                    <li><strong>Automation:</strong> <a href="mailto:noble@reverie-bd.com">noble@reverie-bd.com</a></li>
+                    <li><strong>General Query:</strong> <a href="mailto:info@reverie-bd.com">info@reverie-bd.com</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Social Icons -->
+        <div class="text-center my-4 footer-social">
+            <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-square-youtube"></i></a>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            © Copyright 2025 Reserved by RPAEL<br>
+            <strong>Design and Development by KKB ABir</strong>
+        </div>
+
+    </div>
+</footer>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+
+    <!-- Bootstrap 5.3.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+
+  </body>
+</html>

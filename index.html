@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reverie - Electrical Solutions</title>
+    <script src="assets/js/loader.js"></script>
+
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+
+  <body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container-fluid">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <div class="social-links">
+              <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+              <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+              <a href="#" class="social-icon"
+                ><i class="bi bi-instagram"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="contact-info">
+              <a href="tel:+8801841491050" class="contact-link">
+                <i class="bi bi-telephone-fill"></i> +8801841491050
+              </a>
+              <a href="mailto:info@reverie-bd.com" class="contact-link">
+                <i class="bi bi-envelope-fill"></i> info@reverie-bd.com
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation with Offcanvas Sidebar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img
+            src="assets/img/logo/logo-white.webp"
+            alt="Reverie Logo"
+            class="logo"
+            id="logo"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="offcanvas offcanvas-start"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+              <img
+                src="assets/img/logo/logo-white.webp"
+                alt="Reverie Logo"
+                style="height: 40px"
+              />
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul
+              class="navbar-nav justify-content-end flex-grow-1 pe-0 align-items-center"
+            >
+              <li class="nav-item">
+                <a class="nav-link active" href="#home">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="aboutDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  About <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+                  <li><a class="dropdown-item" href="our-history.html">Our History</a></li>
+                  <li>
+                    <a class="dropdown-item" href="board-of-directors.html">Board of Directors</a>
+                  </li>
+                  <li><a class="dropdown-item" href="our-customers.html">Our Customers</a></li>
+                  <li>
+                    <a class="dropdown-item" href="download.html">Download Documents</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="solutionsDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Solutions <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="solutionsDropdown">
+                  <li>
+                    <a class="dropdown-item" href="hvss.html">High Voltage Substation Solution</a>
+                  </li>
+                 
+                  <li><a class="dropdown-item" href="automation-solutions.html">Industrial & Substation Automation</a></li>
+                  <li>
+                    <a class="dropdown-item" href="gecs.html">Genset & Engine Control System</a>
+                  </li>
+                   <li>
+                    <a class="dropdown-item" href="civil-engineering.html">Civil Engineering</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="productsDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Products <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="productsDropdown">
+                  <li><a class="dropdown-item" href="products.html">Products</a></li>
+                  <li><a class="dropdown-item" href="our-partnerships.html">Our Partnerships</a></li>
+                </ul>
+              </li>
+                            <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="toolsDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Tools <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="toolsDropdown">
+                  <li><a class="dropdown-item" href="testing-tools.html">Testing Tools</a></li>
+                  <li><a class="dropdown-item" href="factory-tools.html">Factory Tools</a></li>
+              
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="galleryDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Gallery <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="galleryDropdown">
+                  <li><a class="dropdown-item" href="gallery.html">Photos</a></li>
+                  <li><a class="dropdown-item" href="videos.html">Videos</a></li>
+                 
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link "
+                  href="press-media.html"
+                  
+                >
+                  Press
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact-us.html">Contact</a>
+              </li>
+              <li class="nav-item">
+                <a class="btn btn-mail" href="#">Mail</a>
+              </li>
+              <li class="nav-item">
+                <a class="btn btn-erp" href="#">ERP</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section with Video Background -->
+    <section class="hero-section" id="home">
+      <div class="video-background">
+        <video autoplay muted loop playsinline id="heroVideo">
+          <source
+            src="http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            type="video/mp4"
+          />
+          Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-12 text-center">
+              <h1 class="hero-title" data-aos="fade-up">
+                <span class="d-block">"YOU JUST IMAGINE,</span>
+                <span class="d-block">WE DO IT FOR YOU"</span>
+              </h1>
+              <a
+                href="#about"
+                class="btn btn-learn-more"
+                data-aos="fade-up"
+                data-aos-delay="200"
+              >
+                LEARN MORE
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Down Indicator -->
+      <div class="scroll-indicator">
+        <i class="bi bi-chevron-down"></i>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section left-right-section" id="about-us">
+      <div class="container">
+        <h2 class="section-title">ABOUT US</h2>
+        <div class="about-content">
+          <div class="row align-items-center">
+            <div class="col-lg-6">
+              <img
+                src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?w=800&h=600&fit=crop"
+                alt="Industrial Facility"
+                class="left-right-section-image"
+              />
+            </div>
+            <div class="col-lg-6">
+              <div class="left-right-section-text">
+                <p>
+                  As the country is growing, there have been a large demand of
+                  detailed engineered solution. We understood that deficit in
+                  the market. We made
+                  <span class="highlight">"REVERIE"</span> for you. Consisting
+                  of about 200 Engineers and 100 (Appr) workers, REVERIE is a
+                  big team to support you, to any kind of Electrical solution.
+                </p>
+                <p>
+                  <span class="highlight">REVERIE</span> is a big team to
+                  support you, to any kind of Electrical solution. We do Design,
+                  Supply, Construction, Installation, Commissioning and
+                  Maintenance of High Voltage Substation, up to 400kV. To
+                  facilitate more to you, REVERIE has established a highly
+                  integrated factory where we produce any size of Transformers
+                  and Switchgears up to 33kV voltage level.
+                </p>
+                <p>
+                  There is a unique product of us. It is Genset and Engine
+                  Control System. Many of our customers are enjoying the maximum
+                  use of their generator resources with our solution. Where the
+                  world is trending to go more towards the Automated system, we
+                  made the service available yet in the doorstep. We provide
+                  extensive automation solution for both Industries and
+                  Substations.
+                </p>
+                <p>
+                  Being an ISO 9001:2015, ISO 14001 & ISO 45001 Company, the
+                  desire of REVERIE has always been the customer satisfaction.
+                  This is our pride that customers provide us repeated orders
+                  which shows we are on the right track on satisfying our
+                  valuable customers.
+                </p>
+                <a href="#" class="btn left-right-section-btn">
+                  <i class="bi bi-arrow-right-circle"></i> ABOUT COMPANY
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section section-color-block mt-2 mt-sm-5" id="our-services">
+      <!-- Wave Separator with Animation -->
+      <div class="wave-separator wave-separator-top">
+        <svg viewBox="0 0 500 30">
+          <path d="M 0,10 C 150,70 350,-30 500,30 L 500,00 L 0,0"></path>
+        </svg>
+      </div>
+
+      <div class="container">
+        <h2 class="section-title-color text-white mt-0 mt-sm-5">
+          OUR SERVICES
+        </h2>
+        <div class="row g-4 justify-content-center">
+          <!-- Service 1: Project Consulting -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-display"></i>
+              </div>
+              <h3 class="main-title">Project Consulting</h3>
+              <p class="main-desc">
+                We provide consultancy services for HV & EHV substation
+                projects, Solar power plants and Industrial power distribution
+                projects for large industries like Steel plants, Utilities and
+                Developers.
+              </p>
+            </div>
+          </div>
+
+          <!-- Service 2: Design Engineering -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-gear-wide-connected"></i>
+              </div>
+              <h3 class="main-title">Design Engineering</h3>
+              <p class="main-desc">
+                We provide unparalleled design & engineering services stemming
+                from rich pool of highly experienced and qualified engineers and
+                state of the art technologies.
+              </p>
+            </div>
+          </div>
+
+          <!-- Service 3: Equipment Supply -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-box-seam"></i>
+              </div>
+              <h3 class="main-title">Equipment Supply</h3>
+              <p class="main-desc">
+                We have highly experienced and trained professionals who
+                customize and provide the entire range as per specifications of
+                the client meeting the national and international norms.
+              </p>
+            </div>
+          </div>
+
+          <!-- Service 4: Project Management -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="400"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-bar-chart-line"></i>
+              </div>
+              <h3 class="main-title">Project Management</h3>
+              <p class="main-desc">
+                Our team of experts undertake the complete project management
+                responsibilities to ensure timely completion within budget and
+                quality standards.
+              </p>
+            </div>
+          </div>
+
+          <!-- Service 5: Industrial Automation -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="500"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-cpu"></i>
+              </div>
+              <h3 class="main-title">Industrial Automation</h3>
+              <p class="main-desc">
+                Industrial automation is the use of control systems, such as
+                computers or robots, and information technologies for handling
+                different processes and machineries in an industry.
+              </p>
+            </div>
+          </div>
+
+          <!-- Service 6: Testing & Commissioning -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="600"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-check2-circle"></i>
+              </div>
+              <h3 class="main-title">Testing & Commissioning</h3>
+              <p class="main-desc">
+                We offer complete testing and commissioning services for
+                electrical systems, ensuring reliability, safety and compliance
+                with all regulatory standards.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wave-separator wave-separator-bottom">
+        <svg viewBox="0 0 500 30">
+          <path d="M 0,10 C 150,70 350,-30 500,30 L 500,00 L 0,0"></path>
+        </svg>
+      </div>
+    </section>
+
+    <section class="solution-section" id="our-solution">
+      <div class="container">
+        <h2 class="section-title">OUR SOLUTIONS</h2>
+        <div class="row g-4 justify-content-center">
+          <!-- Service 1: Project Consulting -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-display"></i>
+              </div>
+              <h3 class="main-title">Project Consulting</h3>
+              <p class="main-desc">
+                We provide consultancy services for HV & EHV substation
+                projects, Solar power plants and Industrial power distribution
+                projects for large industries like Steel plants, Utilities and
+                Developers.
+              </p>
+              <a href="#" class="btn btn-learn-more-solution btn-learn-more"
+                ><i class="bi bi-arrow-right-short"></i> Learn More</a
+              >
+            </div>
+          </div>
+
+          <!-- Service 2: Design Engineering -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-gear-wide-connected"></i>
+              </div>
+              <h3 class="main-title">Design Engineering</h3>
+              <p class="main-desc">
+                We provide unparalleled design & engineering services stemming
+                from rich pool of highly experienced and qualified engineers and
+                state of the art technologies.
+              </p>
+              <a href="#" class="btn btn-learn-more-solution btn-learn-more"
+                ><i class="bi bi-arrow-right-short"></i> Learn More</a
+              >
+            </div>
+          </div>
+
+          <!-- Service 3: Equipment Supply -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-box-seam"></i>
+              </div>
+              <h3 class="main-title">Equipment Supply</h3>
+              <p class="main-desc">
+                We have highly experienced and trained professionals who
+                customize and provide the entire range as per specifications of
+                the client meeting the national and international norms.
+              </p>
+              <a href="#" class="btn btn-learn-more-solution btn-learn-more"
+                ><i class="bi bi-arrow-right-short"></i> Learn More</a
+              >
+            </div>
+          </div>
+
+          <!-- Service 4: Project Management -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="400"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-bar-chart-line"></i>
+              </div>
+              <h3 class="main-title">Project Management</h3>
+              <p class="main-desc">
+                Our team of experts undertake the complete project management
+                responsibilities to ensure timely completion within budget and
+                quality standards.
+              </p>
+              <a href="#" class="btn btn-learn-more-solution btn-learn-more"
+                ><i class="bi bi-arrow-right-short"></i> Learn More</a
+              >
+            </div>
+          </div>
+
+          <!-- Service 5: Industrial Automation -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="500"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-cpu"></i>
+              </div>
+              <h3 class="main-title">Industrial Automation</h3>
+              <p class="main-desc">
+                Industrial automation is the use of control systems, such as
+                computers or robots, and information technologies for handling
+                different processes and machineries in an industry.
+              </p>
+              <a href="#" class="btn btn-learn-more-solution btn-learn-more"
+                ><i class="bi bi-arrow-right-short"></i> Learn More</a
+              >
+            </div>
+          </div>
+
+          <!-- Service 6: Testing & Commissioning -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="600"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-check2-circle"></i>
+              </div>
+              <h3 class="main-title">Testing & Commissioning</h3>
+              <p class="main-desc">
+                We offer complete testing and commissioning services for
+                electrical systems, ensuring reliability, safety and compliance
+                with all regulatory standards.
+              </p>
+              <a href="#" class="btn btn-learn-more-solution btn-learn-more"
+                ><i class="bi bi-arrow-right-short"></i> Learn More</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-section section-color-block mt-2 mt-sm-5" id="our-project">
+      <!-- Wave Separator with Animation -->
+      <div class="wave-separator wave-separator-top">
+        <svg viewBox="0 0 500 30">
+          <path d="M 0,10 C 150,70 350,-30 500,30 L 500,00 L 0,0"></path>
+        </svg>
+      </div>
+
+      <div class="container">
+        <h2 class="section-title-color text-white mt-0 mt-sm-5">OUR PROJECT</h2>
+        <div class="row g-4 justify-content-center">
+          <!-- Service 1: Project Consulting -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="image-card">
+              <img
+                src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?w=800&h=600&fit=crop"
+                alt="Industrial Facility"
+                class=""
+              />
+              <div class="imagecontent-section">
+                <h3 class="imagecontent-title">Project Consulting</h3>
+                <p class="imagecontent-desc">
+                  We provide consultancy services for HV & EHV substation
+                  projects, Solar power plants.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="image-card">
+              <img
+                src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?w=800&h=600&fit=crop"
+                alt="Industrial Facility"
+                class=""
+              />
+              <div class="imagecontent-section">
+                <h3 class="imagecontent-title">Project Consulting</h3>
+                <p class="imagecontent-desc">
+                  We provide consultancy services for HV & EHV substation
+                  projects, Solar power plants.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="image-card">
+              <img
+                src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?w=800&h=600&fit=crop"
+                alt="Industrial Facility"
+                class=""
+              />
+              <div class="imagecontent-section">
+                <h3 class="imagecontent-title">Project Consulting</h3>
+                <p class="imagecontent-desc">
+                  We provide consultancy services for HV & EHV substation
+                  projects, Solar power plants.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="image-card">
+              <img
+                src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?w=800&h=600&fit=crop"
+                alt="Industrial Facility"
+                class=""
+              />
+              <div class="imagecontent-section">
+                <h3 class="imagecontent-title">Project Consulting</h3>
+                <p class="imagecontent-desc">
+                  We provide consultancy services for HV & EHV substation
+                  projects, Solar power plants.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="image-card">
+              <img
+                src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?w=800&h=600&fit=crop"
+                alt="Industrial Facility"
+                class=""
+              />
+              <div class="imagecontent-section">
+                <h3 class="imagecontent-title">Project Consulting</h3>
+                <p class="imagecontent-desc">
+                  We provide consultancy services for HV & EHV substation
+                  projects, Solar power plants.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="image-card">
+              <img
+                src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?w=800&h=600&fit=crop"
+                alt="Industrial Facility"
+                class=""
+              />
+              <div class="imagecontent-section">
+                <h3 class="imagecontent-title">Project Consulting</h3>
+                <p class="imagecontent-desc">
+                  We provide consultancy services for HV & EHV substation
+                  projects, Solar power plants.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="d-block m-auto mt-5 text-center">
+          <a href="#" class="btn common-btn common-btn-white"
+            ><i class="bi bi-chevron-double-right"></i> More Project</a
+          >
+        </div>
+      </div>
+      <div class="wave-separator wave-separator-bottom">
+        <svg viewBox="0 0 500 30" style="fill: var(--third-light)">
+          <path d="M 0,10 C 150,70 350,-30 500,30 L 500,00 L 0,0"></path>
+        </svg>
+      </div>
+    </section>
+
+    <section class="customer-section section-color-white" id="our-customer">
+      <div class="container">
+        <h2 class="section-title">OUR CUSTOMERS</h2>
+        <div class="row g-4 justify-content-center">
+          <!-- Service 1: Project Consulting -->
+          <div class="col-12">
+            <div class="cutomers-imglogo">
+              <div>
+                <img
+                  src="https://www.reverie-bd.com/wp-content/uploads/2022/10/akh-1.png"
+                  class="img-fluid customer-logo"
+                  alt="Git"
+                />
+              </div>
+
+              <div>
+                <img
+                  src="https://www.reverie-bd.com/wp-content/uploads/2022/10/esqr-1.png"
+                  class="img-fluid customer-logo"
+                  alt="NodeJS"
+                />
+              </div>
+
+              <div>
+                <img
+                  src="https://www.reverie-bd.com/wp-content/uploads/2022/10/wzpdcl-1.png"
+                  class="img-fluid customer-logo"
+                  alt="HTML5"
+                />
+              </div>
+              <div>
+                <img
+                  src="https://www.reverie-bd.com/wp-content/uploads/2022/10/pgcb-2.png"
+                  class="img-fluid customer-logo"
+                  alt="HTML5"
+                />
+              </div>
+              <div>
+                <img
+                  src="https://www.reverie-bd.com/wp-content/uploads/2022/10/dpdc-1.png"
+                  class="img-fluid customer-logo"
+                  alt="HTML5"
+                />
+              </div>
+              <div>
+                <img
+                  src="https://www.reverie-bd.com/wp-content/uploads/2022/10/apscl-1.png"
+                  class="img-fluid customer-logo"
+                  alt="HTML5"
+                />
+              </div>
+              <div>
+                <img
+                  src="https://www.reverie-bd.com/wp-content/uploads/2022/10/dp-1.png"
+                  class="img-fluid customer-logo"
+                  alt="HTML5"
+                />
+              </div>
+              <div>
+                <img
+                  src="https://www.reverie-bd.com/wp-content/uploads/2022/10/eplon-1.png"
+                  class="img-fluid customer-logo"
+                  alt="HTML5"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="d-block m-auto mt-5 text-center">
+          <a href="#" class="btn common-btn common-btn-purple"
+            ><i class="bi bi-chevron-double-right"></i> More Project</a
+          >
+        </div>
+      </div>
+      <div class="wave-separator wave-separator-bottom">
+        <svg viewBox="0 0 500 30">
+          <path d="M 0,10 C 150,70 350,-30 500,30 L 500,00 L 0,0"></path>
+        </svg>
+      </div>
+    </section>
+
+    <section class="product-section" id="our-product">
+      <div class="container">
+        <h2 class="section-title">OUR PRODUCTS</h2>
+        <div class="row g-4 justify-content-center">
+          <!-- Service 1: Project Consulting -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-display"></i>
+              </div>
+              <h3 class="main-title">Project Consulting</h3>
+              <p class="main-desc">
+                We provide consultancy services for HV & EHV substation
+                projects, Solar power plants and Industrial power distribution
+                projects for large industries like Steel plants, Utilities and
+                Developers.
+              </p>
+            </div>
+          </div>
+
+          <!-- Service 2: Design Engineering -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-gear-wide-connected"></i>
+              </div>
+              <h3 class="main-title">Design Engineering</h3>
+              <p class="main-desc">
+                We provide unparalleled design & engineering services stemming
+                from rich pool of highly experienced and qualified engineers and
+                state of the art technologies.
+              </p>
+            </div>
+          </div>
+
+          <!-- Service 3: Equipment Supply -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-box-seam"></i>
+              </div>
+              <h3 class="main-title">Equipment Supply</h3>
+              <p class="main-desc">
+                We have highly experienced and trained professionals who
+                customize and provide the entire range as per specifications of
+                the client meeting the national and international norms.
+              </p>
+            </div>
+          </div>
+
+          <!-- Service 4: Project Management -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="400"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-bar-chart-line"></i>
+              </div>
+              <h3 class="main-title">Project Management</h3>
+              <p class="main-desc">
+                Our team of experts undertake the complete project management
+                responsibilities to ensure timely completion within budget and
+                quality standards.
+              </p>
+            </div>
+          </div>
+
+          <!-- Service 5: Industrial Automation -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="500"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-cpu"></i>
+              </div>
+              <h3 class="main-title">Industrial Automation</h3>
+              <p class="main-desc">
+                Industrial automation is the use of control systems, such as
+                computers or robots, and information technologies for handling
+                different processes and machineries in an industry.
+              </p>
+            </div>
+          </div>
+
+          <!-- Service 6: Testing & Commissioning -->
+          <div
+            class="col-lg-4 col-md-6"
+            data-aos="fade-up"
+            data-aos-delay="600"
+          >
+            <div class="mian-card">
+              <div class="icon-wrapper">
+                <i class="bi bi-check2-circle"></i>
+              </div>
+              <h3 class="main-title">Testing & Commissioning</h3>
+              <p class="main-desc">
+                We offer complete testing and commissioning services for
+                electrical systems, ensuring reliability, safety and compliance
+                with all regulatory standards.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="d-block m-auto mt-5 text-center">
+          <a href="#" class="btn common-btn common-btn-purple"
+            ><i class="bi bi-chevron-double-right"></i> More Product</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="lab-section section-color-block mt-2 mt-sm-5" id="our-lab">
+      <!-- Wave Separator with Animation -->
+      <div class="wave-separator wave-separator-top">
+        <svg viewBox="0 0 500 30">
+          <path d="M 0,10 C 150,70 350,-30 500,30 L 500,00 L 0,0"></path>
+        </svg>
+      </div>
+
+      <div class="container">
+ <br>
+        <!-- Title -->
+        <h1 class="lab-title  text-white mt-0 mt-sm-5">Reverie Calibration Lab</h1>
+        <div class="lab-line"></div>
+
+        <!-- Description -->
+        <p class="mb-4">
+            Established in 2019, Reverie Calibration Lab has grown into a highly trusted calibration service provider,
+            accredited by the Bangladesh Accreditation Board (BAB). Our laboratory operates under ISO/IEC 17025:2017 standards,
+            offering Electro-Technical and Thermal Calibration services.
+        </p>
+        <p class="mb-5">
+            With innovation-driven solutions, modern technology, a controlled environmental lab, and strict adherence
+            to international quality standards, we ensure reliable, accurate, and cost-effective calibration services.
+            Our ethical business practices and customer-centric approach have helped us build a strong and loyal client base.
+        </p>
+
+        <!-- Cards -->
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+                <div class="info-card">
+                    <h4><i class="bi bi-patch-check"></i> BAB Accreditation</h4>
+                    <p>
+                        ISO/IEC 17025:2017 accreditation ensures the highest competence and quality assurance
+                        for calibration and testing laboratories, demonstrating our commitment to international standards.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="info-card">
+                    <h4><i class="bi bi-bullseye"></i> Our Goal</h4>
+                    <p>
+                        Our goal is to deliver outstanding customer service, technical support, flexibility,
+                        and exceptional value—ensuring every calibration process is easy, reliable, and cost-effective.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="info-card">
+                    <h4><i class="bi bi-shield-check"></i> Quality Policy</h4>
+                    <p>
+                        We comply with ISO/IEC 17025:2017 and continuously improve our management system through
+                        audits, reviews, and customer feedback to maintain the highest quality standards.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+        <div class="d-block m-auto mt-5 text-center">
+          <a href="#" class="btn common-btn common-btn-white"
+            ><i class="bi bi-chevron-double-right"></i> Learn More</a
+          >
+        </div>
+    </div>
+      <div class="wave-separator wave-separator-bottom">
+        <svg viewBox="0 0 500 30" style="fill: #fff">
+          <path d="M 0,10 C 150,70 350,-30 500,30 L 500,00 L 0,0"></path>
+        </svg>
+      </div>
+    </section>
+
+<section class="recent-blog-postst section " id="recent-blog-postst" >
+
+      <!-- Section Title -->
+      <div class="container">
+        <h2 class="section-title">BLOG & EVENTS</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6">
+            <div class="post-item position-relative aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+              <div class="post-content d-flex flex-column">
+                <h3 class="post-title">The effects of geopolitical shifts on
+                  global security</h3>
+                <p class="post-date"><span>World News</span> - <span>Sep 9, 2024</span></p>
+                <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+              </div>
+              <div class="post-img position-relative overflow-hidden">
+                <img src="assets/img/blog/blog-post-1.webp" class="img-fluid" alt="">
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="post-item position-relative aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+              <div class="post-content d-flex flex-column">
+                <h3 class="post-title">The effects of geopolitical shifts on
+                  global security</h3>
+                <p class="post-date"><span>World News</span> - <span>Sep 9, 2024</span></p>
+                <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+              </div>
+              <div class="post-img position-relative overflow-hidden">
+                <img src="assets/img/blog/blog-post-square-1.webp" class="img-fluid" alt="">
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="post-item position-relative aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+              <div class="post-content d-flex flex-column">
+                <h3 class="post-title">The effects of geopolitical shifts on
+                  global security</h3>
+                <p class="post-date"><span>World News</span> - <span>Sep 9, 2024</span></p>
+                <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+              </div>
+              <div class="post-img position-relative overflow-hidden">
+                <img src="assets/img/blog/blog-post-square-3.webp" class="img-fluid" alt="">
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="post-item position-relative aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+              <div class="post-content d-flex flex-column">
+                <h3 class="post-title">The effects of geopolitical shifts on
+                  global security</h3>
+                <p class="post-date"><span>World News</span> - <span>Sep 9, 2024</span></p>
+                <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+              </div>
+              <div class="post-img position-relative overflow-hidden">
+                <img src="assets/img/blog/blog-post-square-5.webp" class="img-fluid" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+         <div class="d-block m-auto mt-5 text-center">
+          <a href="#" class="btn common-btn common-btn-purple"
+            ><i class="bi bi-chevron-double-right"></i> More Blog</a
+          >
+        </div>
+      </div>
+
+    </section>
+
+
+<footer class="footer-section section-color-block mt-2 mt-sm-5" id="our-footer">
+      <div class="wave-separator wave-separator-top">
+        <svg viewBox="0 0 500 30">
+          <path d="M 0,10 C 150,70 350,-30 500,30 L 500,00 L 0,0"></path>
+        </svg>
+      </div>
+   <div class="container">
+        <h2 class="section-title-color text-white mt-0 mt-sm-0 opacity-0">footer</h2>
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-md-3 col-12">
+                <h4 class="footer-title">Registered Office</h4>
+                <ul>
+                    <li>Evergreen Plaza, 5th Floor,<br>260/B Tejgaon I/A, Dhaka 1208</li>
+                    <li>Tel: +880 1841 436100</li>
+                    <li><a href="mailto:info@reverie-bd.com">info@reverie-bd.com</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3 col-12">
+                <h4 class="footer-title">Project Office</h4>
+                <ul>
+                    <li>House #95, Block #B, Road #4, Banani, Dhaka</li>
+                    <li>Tel: +880 1841 436100</li>
+                    <li><a href="mailto:info@reverie-bd.com">info@reverie-bd.com</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3 col-12">
+                <h4 class="footer-title">Factory Office</h4>
+                <ul>
+                    <li>Narsinghachar, Noakanda, Gozaria,<br>Palash, Narsingdi</li>
+                    <li>Tel: +880 1841 436100</li>
+                    <li><a href="mailto:info@reverie-bd.com">info@reverie-bd.com</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3 col-12">
+                <h4 class="footer-title">Contact Us</h4>
+                <ul>
+                    <li><strong>Automation:</strong> <a href="mailto:noble@reverie-bd.com">noble@reverie-bd.com</a></li>
+                    <li><strong>General Query:</strong> <a href="mailto:info@reverie-bd.com">info@reverie-bd.com</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Social Icons -->
+        <div class="text-center my-4 footer-social">
+            <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-square-youtube"></i></a>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            © Copyright 2025 Reserved by RPAEL<br>
+            <strong>Design and Development by KKB ABir</strong>
+        </div>
+
+    </div>
+</footer>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+
+    <!-- Bootstrap 5.3.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+
+    
+  </body>
+</html>

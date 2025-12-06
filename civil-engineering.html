@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>civil-engineering</title>
+    <script src="assets/js/loader.js"></script>
+
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+<style>
+        .cutomers-imglogo div {
+        box-shadow: 0 5px 20px rgba(118, 118, 118, 0.2);
+    }
+    .mv-box-block-extand ul li{list-style-type: none;
+     margin-bottom: 15px;
+    }
+    .mv-box h4 {
+    text-align: left;
+}
+    @media (max-width: 576px) {
+    .left-right-section {
+        padding: 20px 0;
+    }
+        .section-title {
+        padding-top: 30px;
+                text-transform: uppercase;
+    }
+}
+</style>
+  <body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container-fluid">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <div class="social-links">
+              <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+              <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+              <a href="#" class="social-icon"
+                ><i class="bi bi-instagram"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="contact-info">
+              <a href="tel:+8801841491050" class="contact-link">
+                <i class="bi bi-telephone-fill"></i> +8801841491050
+              </a>
+              <a href="mailto:info@reverie-bd.com" class="contact-link">
+                <i class="bi bi-envelope-fill"></i> info@reverie-bd.com
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation with Offcanvas Sidebar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="assets/img/logo/logo-white.webp"
+            alt="Reverie Logo"
+            class="logo"
+            id="logo"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="offcanvas offcanvas-start"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+              <img
+                src="assets/img/logo/logo-white.webp"
+                alt="Reverie Logo"
+                style="height: 40px"
+              />
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul
+              class="navbar-nav justify-content-end flex-grow-1 pe-0 align-items-center"
+            >
+              <li class="nav-item">
+                <a class="nav-link " href="index.html">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link  dropdown-toggle"
+                  href="#"
+                  id="aboutDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  About <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+                  <li><a class="dropdown-item " href="our-history.html">Our History</a></li>
+                  <li>
+                    <a class="dropdown-item" href="board-of-directors.html">Board of Directors</a>
+                  </li>
+                  <li><a class="dropdown-item " href="our-customers.html">Our Customers</a></li>
+                  <li>
+                    <a class="dropdown-item" href="download.html">Download Documents</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link active dropdown-toggle"
+                  href="#"
+                  id="solutionsDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Solutions <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="solutionsDropdown">
+                  <li>
+                    <a class="dropdown-item " href="hvss.html">High Voltage Substation Solution</a>
+                  </li>
+                 
+                  <li><a class="dropdown-item" href="automation-solutions.html">Industrial & Substation Automation</a></li>
+                  <li>
+                    <a class="dropdown-item" href="gecs.html">Genset & Engine Control System</a>
+                  </li>
+                   <li>
+                    <a class="dropdown-item active" href="civil-engineering.html">Civil Engineering</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="productsDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Products <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="productsDropdown">
+                  <li><a class="dropdown-item" href="products.html">Products</a></li>
+                  <li><a class="dropdown-item" href="our-partnerships.html">Our Partnerships</a></li>
+                </ul>
+              </li>
+                           <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="toolsDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Tools <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="toolsDropdown">
+                  <li><a class="dropdown-item" href="testing-tools.html">Testing Tools</a></li>
+                  <li><a class="dropdown-item" href="factory-tools.html">Factory Tools</a></li>
+              
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="galleryDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Gallery <i class="bi bi-chevron-down"></i>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="galleryDropdown">
+                  <li><a class="dropdown-item" href="gallery.html">Photos</a></li>
+                  <li><a class="dropdown-item" href="videos.html">Videos</a></li>
+                 
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link "
+                  href="press-media.html"
+                  
+                >
+                  Press
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact-us.html">Contact</a>
+              </li>
+              <li class="nav-item">
+                <a class="btn btn-mail" href="#">Mail</a>
+              </li>
+              <li class="nav-item">
+                <a class="btn btn-erp" href="#">ERP</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section with Video Background -->
+    <section class="subpage-hero-section  " id="subhero" >
+    <!-- animated blurred wave background -->
+    <svg 
+ viewBox="0 0 2 1" 
+ preserveAspectRatio="none">
+  <defs>
+    <path id="w" 
+      d="
+      m0 1v-.5 
+      q.5.5 1 0
+      t1 0 1 0 1 0
+      v.5z" />
+  </defs>
+  <g>
+   <use href="#w" y=".0" fill="#2d55aa" />
+   <use href="#w" y=".1" fill="#3461c1" />
+   <use href="#w" y=".2" fill="#4579e2" />
+  </g>
+ </svg>
+
+    <!-- dark overlay -->
+    <div class="hero-overlay"></div>
+
+    <!-- content -->
+    <div class="hero-content container">
+      <h1 class="hero-title">Civil Engineering</h1>
+      <p class="hero-sub">Design, Engineering, Transportation, Civil, Installation, Testing And Commissioning Of Electrical Substation.</p>
+    </div>
+
+    <!-- decorative bottom fade -->
+    <div class="hero-bottom-edge"></div>
+    
+    </section>
+    
+   <section class="mv-box-block mv-box-block-extand mt-5">
+         <div class="container ">
+            <div class="row g-4">
+
+                <!-- Vision -->
+               <div class="col-md-6">
+                <div class="mv-box">
+                    <div class="d-flex align-items-center mb-3">
+                   <i class="bi bi-broadcast-pin servicevoltage-icon"></i>
+                    <h4 class="mb-0">Geotechnical Investigation & Concrete Test</h4>
+                </div>
+                    <ul>
+                     <li>1. Sub-soil Investigation work which includes Standard Penetration Test, Field Density Test, Standard Proctor Test, Modified Proctor Test, Field Permeability Test etc.</li>
+                    <li>2. REVERIE offers in-situ testing only. Laboratory tests generally carried out from reputed third party agency.</li>
+                    <li>3. For concrete slump test and strength test, REVERIE has an in-house facility along with a field testing team.</li>
+                    
+                    </ul>
+                </div>
+                </div>
+
+                <!-- Mission -->
+                <div class="col-md-6">
+                <div class="mv-box">
+                    <div class="d-flex align-items-center mb-3">
+                    <i class="bi bi-display servicevoltage-icon"></i>
+                    <h4 class="mb-0">Pile Construction & Pile Related Test</h4>
+                </div>
+                    <ul>
+                    <li>1. REVERIE offers Design, Construction and Consultancy for both Cast-in-situ & Pre-cast piling work.</li>
+                    <li>2. REVERIE owns 8nos Piling Rig for Cast-in-situ piling work by Percussion method.</li>
+                    <li>3. REVERIE also offers Cast-in-situ piling using Rotary method& Pre-cast piling work.</li>
+                    <li>4. REVERIE offers Pile Integrity Test, Static Compressive Load Test, Static Tension Load Test & Lateral Load Test for both Cast-in-situ & Pre-cast piles.</li>
+                    
+                    </ul>
+                </div>
+                </div>
+                   <div class="col-md-6">
+                <div class="mv-box">
+                    <div class="d-flex align-items-center mb-3">
+                    <i class="bi bi-display servicevoltage-icon"></i>
+                    <h4 class="mb-0">Pile Construction & Pile Related Test</h4>
+                </div>
+                    <ul>
+                    <li>1. REVERIE offers Design, Construction and Consultancy for both Cast-in-situ & Pre-cast piling work.</li>
+                    <li>2. REVERIE owns 8nos Piling Rig for Cast-in-situ piling work by Percussion method.</li>
+                    <li>3. REVERIE also offers Cast-in-situ piling using Rotary method& Pre-cast piling work.</li>
+                    <li>4. REVERIE offers Pile Integrity Test, Static Compressive Load Test, Static Tension Load Test & Lateral Load Test for both Cast-in-situ & Pre-cast piles.</li>
+                    
+                    </ul>
+                </div>
+                </div>
+                  
+                <div class="col-md-6">
+                <div class="mv-box">
+                    <div class="d-flex align-items-center mb-3">
+                   <i class="bi bi-broadcast-pin servicevoltage-icon"></i>
+                    <h4 class="mb-0">Geotechnical Investigation & Concrete Test</h4>
+                </div>
+                    <ul>
+                     <li>1. Sub-soil Investigation work which includes Standard Penetration Test, Field Density Test, Standard Proctor Test, Modified Proctor Test, Field Permeability Test etc.</li>
+                    <li>2. REVERIE offers in-situ testing only. Laboratory tests generally carried out from reputed third party agency.</li>
+                    <li>3. For concrete slump test and strength test, REVERIE has an in-house facility along with a field testing team.</li>
+                    
+                    </ul>
+                </div>
+                </div>
+
+
+
+            </div>
+            </div>
+     </section>
+
+
+<footer class="footer-section section-color-block mt-2 mt-sm-5" id="our-footer">
+      <div class="wave-separator wave-separator-top">
+        <svg viewBox="0 0 500 30">
+          <path d="M 0,10 C 150,70 350,-30 500,30 L 500,00 L 0,0"></path>
+        </svg>
+      </div>
+   <div class="container">
+        <h2 class="section-title-color text-white mt-0 mt-sm-0 opacity-0">footer</h2>
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-md-3 col-12">
+                <h4 class="footer-title">Registered Office</h4>
+                <ul>
+                    <li>Evergreen Plaza, 5th Floor,<br>260/B Tejgaon I/A, Dhaka 1208</li>
+                    <li>Tel: +880 1841 436100</li>
+                    <li><a href="mailto:info@reverie-bd.com">info@reverie-bd.com</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3 col-12">
+                <h4 class="footer-title">Project Office</h4>
+                <ul>
+                    <li>House #95, Block #B, Road #4, Banani, Dhaka</li>
+                    <li>Tel: +880 1841 436100</li>
+                    <li><a href="mailto:info@reverie-bd.com">info@reverie-bd.com</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3 col-12">
+                <h4 class="footer-title">Factory Office</h4>
+                <ul>
+                    <li>Narsinghachar, Noakanda, Gozaria,<br>Palash, Narsingdi</li>
+                    <li>Tel: +880 1841 436100</li>
+                    <li><a href="mailto:info@reverie-bd.com">info@reverie-bd.com</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3 col-12">
+                <h4 class="footer-title">Contact Us</h4>
+                <ul>
+                    <li><strong>Automation:</strong> <a href="mailto:noble@reverie-bd.com">noble@reverie-bd.com</a></li>
+                    <li><strong>General Query:</strong> <a href="mailto:info@reverie-bd.com">info@reverie-bd.com</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Social Icons -->
+        <div class="text-center my-4 footer-social">
+            <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-square-youtube"></i></a>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            © Copyright 2025 Reserved by RPAEL<br>
+            <strong>Design and Development by KKB ABir</strong>
+        </div>
+
+    </div>
+</footer>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+
+    <!-- Bootstrap 5.3.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+
+  </body>
+</html>
